@@ -49,7 +49,7 @@ raw modality maximum through RGB transfer functions, with opaque projection outp
 
 ## Install
 
-The base module requires Go 1.22 or newer.
+The base module requires Go 1.25.0 or newer.
 
 ```sh
 go get github.com/ThalesMMS/dicom-go

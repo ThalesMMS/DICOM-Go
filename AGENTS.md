@@ -2,7 +2,7 @@
 
 ## Project Structure & Module Organization
 
-This is a Go 1.22 module for DICOM file, JSON, pixel data, dictionary, and networking support. Networking includes reusable DIMSE and DICOMweb protocol/client primitives; application catalogs, node stores, credential policy, jobs, and UI orchestration stay outside this module. Public packages live at the repository root and in `core/`, `parser/`, `object/`, `transfer/`, `dictionary/`, `dicomjson/`, `pixeldata/`, and `net/`. Command-line tools are under `cmd/` (`dcmdump`, `echoscu`, `storescp`, `findscu`, and related tools). Internal helpers and generated standard data live in `internal/`. Examples are in `examples/`, with a separate viewer module in `examples/viewer/`. Design notes, conformance scope, roadmap material, and interop setup live in `docs/`; update them when behavior changes.
+This is a Go 1.25.0 module for DICOM file, JSON, pixel data, dictionary, and networking support. Networking includes reusable DIMSE and DICOMweb protocol/client primitives; application catalogs, node stores, credential policy, jobs, and UI orchestration stay outside this module. Public packages live at the repository root and in `core/`, `parser/`, `object/`, `transfer/`, `dictionary/`, `dicomjson/`, `pixeldata/`, and `net/`. Command-line tools are under `cmd/` (`dcmdump`, `echoscu`, `storescp`, `findscu`, and related tools). Internal helpers and generated standard data live in `internal/`. Examples are in `examples/`, with a separate viewer module in `examples/viewer/`. Design notes, conformance scope, roadmap material, and interop setup live in `docs/`; update them when behavior changes.
 
 ## Build, Test, and Development Commands
 

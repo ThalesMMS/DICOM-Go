@@ -19,7 +19,7 @@ using that older interpreter in the current test profiles.
 ## Required Tools
 
 
-- Go 1.22 or newer.
+- Go 1.25.0 or newer.
 - Optional external DICOM peer for network checks. The documented local target
   is Orthanc on `ORTHANC_HOST:ORTHANC_PORT`.
 - Optional Horos peer for manual lab checks. The documented target is Horos on

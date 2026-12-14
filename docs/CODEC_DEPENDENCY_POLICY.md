@@ -53,6 +53,12 @@ make codecfull-check
 codec checks are explicit so CI and application builds can opt into them without
 changing the default profile.
 
+When updating Go dependencies, keep the OpenJPEG adapter in
+[`dcmconv_openjpeg.mod`](../dcmconv_openjpeg.mod). A root `go mod tidy` also
+examines tagged imports and can add the adapter to the default module.
+Review both manifests and run the [OpenJPEG build](DCMCONV_PARITY.md)
+separately from the default build.
+
 The policy scanner supports Bash 3.2 and newer, including Git Bash. It inspects
 `go.mod` and `go.sum` recursively under both codec example trees, including
 hidden directories and paths containing spaces, without invoking `find`.

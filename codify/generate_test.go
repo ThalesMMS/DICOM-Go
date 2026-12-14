@@ -56,7 +56,7 @@ func runGenerated(t *testing.T, source []byte, harness string) []byte {
 	if err != nil {
 		t.Fatal(err)
 	}
-	mod := "module github.com/ThalesMMS/dicom-go/codify/generatedfixture\n\ngo 1.22\n\nrequire github.com/ThalesMMS/dicom-go v0.0.0\nreplace github.com/ThalesMMS/dicom-go => " + strconv.Quote(filepath.ToSlash(root)) + "\n"
+	mod := "module github.com/ThalesMMS/dicom-go/codify/generatedfixture\n\ngo 1.25.0\n\nrequire github.com/ThalesMMS/dicom-go v0.0.0\nreplace github.com/ThalesMMS/dicom-go => " + strconv.Quote(filepath.ToSlash(root)) + "\n"
 	for name, data := range map[string][]byte{"go.mod": []byte(mod), "generated.go": source, "harness_test.go": []byte(harness)} {
 		if err := os.WriteFile(filepath.Join(dir, name), data, 0600); err != nil {
 			t.Fatal(err)

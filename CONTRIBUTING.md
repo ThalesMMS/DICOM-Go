@@ -4,7 +4,7 @@ Contributions should keep the repository testable and predictable before expandi
 
 ## Local workflow
 
-Use Go 1.22 or newer and run the standardized targets from the repository root:
+Use Go 1.25.0 or newer and run the standardized targets from the repository root:
 
 ```sh
 make fmt
